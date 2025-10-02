@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { GenerateText } from './components/generate-text/generate-text';
+import { ModelsList } from './components/models-list/models-list';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [GenerateText, ModelsList],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
