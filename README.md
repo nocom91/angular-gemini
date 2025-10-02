@@ -13,6 +13,23 @@ This project is an AI-powered web application built with Angular and Gemini, bas
 - Node.js (v18+ recommended)
 - npm
 
+## Environment Variables
+
+Configuration for Gemini API is managed using environment variables.  
+Copy `.env.example` to `.env` and set your Gemini API key:
+
+```sh
+cp .env.example .env
+```
+
+Edit `.env` and replace the placeholder with your actual API key:
+
+```
+GEMINI_API_KEY=your-gemini-api-key-here
+```
+
+> **Note:** The `.env.example` file provides the required variable names and format.
+
 ## Getting Started
 
 ### 1. Clone the repository
@@ -28,7 +45,11 @@ cd angular-gemini
 npm install
 ```
 
-### 3. Run the server (Gemini API backend)
+### 3. Set up environment variables
+
+See the [Environment Variables](#environment-variables) section above.
+
+### 4. Run the server (Gemini API backend)
 
 ```sh
 node server.js
@@ -36,7 +57,7 @@ node server.js
 
 The server will start on [http://localhost:3000](http://localhost:3000).
 
-### 4. Run the Angular client application
+### 5. Run the Angular client application
 
 ```sh
 npm start
