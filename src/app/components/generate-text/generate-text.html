@@ -1,0 +1,35 @@
+<div class="container">
+  <h2>AI Text Generator</h2>
+
+  <form #textForm="ngForm" (ngSubmit)="generateResponse()" class="form">
+    <div class="input-group">
+      <label for="prompt">Enter your prompt:</label>
+      <textarea
+        name="prompt"
+        id="prompt"
+        class="textarea"
+        [(ngModel)]="prompt"
+        required
+        placeholder="Type your prompt here..."
+        rows="4"
+      ></textarea>
+    </div>
+    <button type="submit" class="submit-btn" [disabled]="!textForm.form.valid">
+      Generate Response
+    </button>
+  </form>
+
+  @let response = generatedResponse();
+
+  @if (response.text) {
+    <div class="response-section">
+      <h3>Reponse:</h3>
+      <div
+        [class.reponse-box]="response.error === null"
+        [class.error-box]="response.error !== null"
+      >
+        {{ response.text }}
+      </div>
+    </div>
+  }
+</div>
