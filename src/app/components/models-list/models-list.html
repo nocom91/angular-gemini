@@ -1,0 +1,22 @@
+<div class="models-container">
+  <h2>Available Models</h2>
+
+  @if (modelsResource.isLoading()) {
+    <div class="loading">Loading models...</div>
+  }
+
+  @if (modelsResource.error()) {
+    <div class="error">Error loading models: {{ modelsResource.error() }}</div>
+  }
+
+  @if (modelsResource.value(); as models) {
+    <ul class="models-list">
+      @for (model of modelsResource.value()?.pageInternal; track model.name) {
+        <li class="model-card">
+          <h3>{{ model.displayName }}</h3>
+          <p>Name: {{ model.name }}</p>
+        </li>
+      }
+    </ul>
+  }
+</div>

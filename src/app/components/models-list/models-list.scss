@@ -1,0 +1,62 @@
+.models-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+.models-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.loading {
+  color: #888;
+  text-align: center;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
+
+.error {
+  background: #ffeaea;
+  border: 1px solid #ffb3b3;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: #d8000c;
+  font-size: 1rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.models-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.model-card {
+  background: #f4f8fb;
+  border: 1px solid #cce3f6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: #222;
+  font-size: 1rem;
+}
+
+.model-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  color: #222;
+}
+
+.model-card p {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+}
